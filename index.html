@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message Saint Valentin - RCC Zoundja</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: white;
+    color: #ff1493;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hidden-message {
+    display: none;
+    margin-top: 20px;
+    text-align: justify;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+#toggle {
+    display: none;
+}
+
+#toggle:checked + .button + .hidden-message {
+    display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Bonne Saint Valentin ❤️</h1>
+    <h2>Message pour les jeunes charismatiques</h2>
+    <p>
+        La Saint Valentin n’est pas seulement une fête de l’amour romantique,  
+        mais aussi une occasion de réfléchir sur l’amour que Dieu nous enseigne.  
+        Saint Valentin, martyr chrétien du IIIᵉ siècle, a donné sa vie pour défendre le mariage et l’amour fidèle au Christ.  
+        Il célébrait et protégeait l’amour dans un contexte où l’empereur romain interdisait les mariages, pensant que les hommes mariés faisaient de mauvais soldats.
+    </p>
+
+    <!-- Checkbox cachée -->
+    <input type="checkbox" id="toggle">
+
+    <!-- Bouton -->
+    <label for="toggle" class="button">Clique ici pour ton message 💌</label>
+
+    <!-- Message caché -->
+    <div class="hidden-message">
+        <strong>Chers jeunes,</strong> 💖<br><br>
+        En ce jour de la Saint Valentin, nous, le <strong>RCC de Zoundja</strong>, désirons vous rappeler que l’amour véritable va bien au-delà des simples gestes ou des cadeaux.<br><br>
+        La jeunesse est une période précieuse où vous pouvez semer les graines de relations saines et de fraternité sincère.  
+        Ce jour est une occasion non seulement de célébrer l’affection entre amis et familles, mais surtout de réfléchir à l’amour que Dieu nous inspire et nous invite à vivre chaque jour.<br><br>
+        Nous vous encourageons à :<br>
+        - 💖 Cultiver l’amitié et la solidarité entre vous, sans jalousie ni orgueil.<br>
+        - 🙏 Prier pour vos proches et ceux qui vous entourent, afin que l’amour divin guide vos actions.<br>
+        - 🌟 Être des témoins de la lumière du Christ dans vos communautés, en incarnant le respect, la bienveillance et la fidélité.<br>
+        - 🎁 Partager l’amour non seulement par les mots, mais par vos actes : écoutez, soutenez, encouragez.<br><br>
+        Souvenez-vous que l’amour chrétien est patient et généreux, il ne cherche pas son intérêt mais le bien de l’autre.  
+        En vivant selon ces principes, vous contribuez à bâtir des relations authentiques et durables, inspirées par l’exemple de Saint Valentin.<br><br>
+        En ce jour, nous vous souhaitons à tous une <strong>Joyeuse Saint Valentin</strong>, pleine de paix, de joie et de fraternité.  
+        Que le Seigneur remplisse vos cœurs de son amour incommensurable et vous guide dans toutes vos actions.<br><br>
+        <strong>Avec affection et bénédiction,</strong><br>
+        <strong>Le RCC de Zoundja</strong>
+    </div>
+</div>
+
+</body>
+</html>
